@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.blend*
+*.obj
+*.zip
+*.json
+!examples/legs.json
+*.log
+*.bfres*
+*.zs
+*.txtg
+romfs/
+.env*
